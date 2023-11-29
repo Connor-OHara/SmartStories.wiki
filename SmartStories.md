@@ -1,4 +1,3 @@
-# SmartStories
 This GitHub page will describe the project, and provide instructions, code, and hardware setups so that anyone can recreate the project.
 
 # Team Members
