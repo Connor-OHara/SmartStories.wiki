@@ -1,5 +1,5 @@
 # SmartStories
-This GitHub page will describe the project, and provide instructions, code, and hardware setups so that anyone can recreate the project.
+This GitHub page describes the project and provides instructions, code, and hardware setups so that anyone can recreate the project.
 
 # Team Members
 
@@ -10,7 +10,7 @@ SmartStories is a Raspberry PI-controlled AI-powered fairy-tale-generating child
 
 # Parts List
 
-| Part| Description | Link |
+| Part | Description | Link |
 |---|---|---|
 | Raspberry Pi | Raspberry Pi 4 Model B | [Amazon](https://www.amazon.com/Raspberry-Model-2019-Quad-Bluetooth/dp/B07TD42S27/ref=asc_df_B07TD42S27/?tag=&linkCode=df0&hvadid=380013417597&hvpos=&hvnetw=g&hvrand=1957032308805585891&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9060223&hvtargid=pla-774661502856&mcid=bb80b68c0d163fbd9e88c623f6ed8c4c&ref=&adgrpid=77922879259&gclid=Cj0KCQiA35urBhDCARIsAOU7Qwkjj2N32AGh2whXUK_Ogp_puLBe-zXFm7p9feiTtoxxHu6yd3ZZz7saAhEHEALw_wcB&th=1) |
 | Display | Raspberry Pi Display V1.1 | [Amazon](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/ref=asc_df_B0153R2A9I/?tag=hyprod-20&linkCode=df0&hvadid=198093101467&hvpos=&hvnetw=g&hvrand=4311572734010948793&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9060223&hvtargid=pla-378617883326&psc=1&mcid=5ce70dae24e7321fb9c2fa80b99a732b&gclid=Cj0KCQiA35urBhDCARIsAOU7Qwmdh9hV4n8HLwwMMVZYcxkEfUKtCS7TC4i4cexnMaeTHyhxbOu2v_QaAoOyEALw_wcB) |
@@ -20,11 +20,27 @@ SmartStories is a Raspberry PI-controlled AI-powered fairy-tale-generating child
 
 # Hardware Setup
 
-# API Keys needed
+# APIs
+| API | Link to Library | Link to key |
+|---|---|---|
+| OpenAI | [Library](https://platform.openai.com/docs/libraries/python-library) | [Key](https://openai.com/blog/openai-api)
+| Google Text-to-Speech | [Library](https://gtts.readthedocs.io/en/latest/module.html) | Not Required
 
 # Program Flow
+![SmartStoriesProgram drawio (1)](https://github.com/Connor-OHara/SmartStories/assets/92762757/d447ff87-797b-41a9-8b2e-e1aa5e772784)
 
 # Case Design
+The case was laser-cut using a box layout from [MakerCase](https://en.makercase.com/#/). The materials used were cast acrylic and pine wood.
 
-# Code
+Put image of completed box here
 
+# C++ Code
+The primary software for the project is C++, which calls the Python code and several Linux bash commands.
+Add Link Here
+
+# Python Code
+The APIs for the project are communicated through the Python script.
+
+Python Script - [SmartStories.py](https://github.com/Connor-OHara/SmartStories/blob/main/SmartStories.py)
+
+# Guide
