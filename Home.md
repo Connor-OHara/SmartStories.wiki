@@ -17,8 +17,17 @@ SmartStories is a Raspberry PI-controlled AI-powered fairy-tale-generating child
 | Microphone | Mini USB Microphone | [Adafruit](https://www.adafruit.com/product/3367?gad_source=1&gclid=Cj0KCQiA35urBhDCARIsAOU7QwkiuBVZTYd5D6t3PBqZuUp6ylpcfJ83huYcisZoye682M0gpVEqZ60aAhBREALw_wcB) |
 | Speaker | Audio Jack Speaker | [Walmart](https://www.walmart.com/ip/RONSHIN-Portable-Computer-Speakers-USB-Powered-Desktop-Mini-Speaker-Bass-Sound-Music-Player-System-Wired-Small-Speaker/456510005) |
 | LED Array | NeoPixel | [Adafruit](https://www.digikey.com/en/products/detail/adafruit-industries-llc/3919/9658068?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_Medium%20ROAS%20Categories&utm_term=&utm_content=&utm_id=go_cmp-20223376311_adg-_ad-__dev-c_ext-_prd-9658068_sig-Cj0KCQiA35urBhDCARIsAOU7QwnqkPnTZBR7gY6ih8k1XNlwe5AUOKFZHMWirH3XGicrwXYhpPA7BgkaAsxcEALw_wcB&gad_source=1&gclid=Cj0KCQiA35urBhDCARIsAOU7QwnqkPnTZBR7gY6ih8k1XNlwe5AUOKFZHMWirH3XGicrwXYhpPA7BgkaAsxcEALw_wcB) |
+| Breakout | PWM Breakout | [Adafruit](https://www.adafruit.com/product/1411) |
 
 # Hardware Setup
+Use the following markers for easy of sight:
+- Purple represents visual components
+- Green represents audio components
+- Blue represents the controller
+- Orange represents interrupt components.
+
+![HardwareHookUpSmastStories drawio](https://github.com/Connor-OHara/SmartStories/assets/92762757/bc9ee06e-522b-4232-bfd8-1dcde5fec61e)
+
 
 # APIs
 | API | Link to Library | Link to key |
@@ -44,3 +53,9 @@ The APIs for the project are communicated through the Python script.
 Python Script - [SmartStories.py](https://github.com/Connor-OHara/SmartStories/blob/main/SmartStories.py)
 
 # Guide
+Below is a step-by-step guide on how to operate the project properly.
+1) Hold the button and speak clearly into the microphone. Once you finish describing your story, release the button.
+2) Wait for the Raspberry Pi to complete its communication to OpenAI
+3) Listen to the story and enjoy the show.
+
+Here is a video demonstration - Add Link
