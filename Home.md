@@ -6,7 +6,7 @@ This GitHub page describes the project and provides instructions, code, and hard
 Connor O'Hara, Daniel Terrell, Robert Bayer
 
 # Project Description
-SmartStories is a Raspberry PI-controlled AI-powered fairy-tale-generating children’s entertainment device. The project utilizes Google’s text-to-speech API to take a spoken prompt from the user. The prompt is passed into GPT 4. From here, it is broken down and then fed to DALLE 2 to generate images. Then, as the PI reads the story to the children, it displays the generated images on a screen to make the story feel more lively.
+SmartStories is a Raspberry PI-controlled AI-powered fairy-tale-generating children’s entertainment device. The project utilizes OpenAI's Whisper API to interpret spoken input from the user. The prompt is passed into GPT 4. From here, it is broken down and then fed to DALLE 2 to generate images. Then, as the PI reads the story using Google’s text-to-speech API, it displays the generated images on a screen to make the story more lively.
 
 # Parts List
 
@@ -41,7 +41,8 @@ Use the following markers for easy of sight:
 # Case Design
 The case was laser-cut using a box layout from [MakerCase](https://en.makercase.com/#/). The materials used were cast acrylic and pine wood.
 
-Put image of completed box here
+![PXL_20231208_190526888](https://github.com/Connor-OHara/SmartStories/assets/92762757/54dcb803-199d-4e01-a5be-6322ef76f9b8)
+![PXL_20231208_190901715](https://github.com/Connor-OHara/SmartStories/assets/92762757/70b85ade-8314-4fd5-acd2-2c6171f365e4)
 
 # C++ Code
 The primary software for the project is C++, which calls the Python code and several Linux bash commands.
@@ -58,4 +59,4 @@ Below is a step-by-step guide on how to operate the project properly.
 2) Wait for the Raspberry Pi to complete its communication to OpenAI
 3) Listen to the story and enjoy the show.
 
-Here is a video demonstration - Add Link
+Here is a video demonstration - [YouTube]()
