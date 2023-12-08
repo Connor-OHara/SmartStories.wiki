@@ -16,7 +16,7 @@ SmartStories is a Raspberry PI-controlled AI-powered fairy-tale-generating child
 | Display | Raspberry Pi Display V1.1 | [Amazon](https://www.amazon.com/Raspberry-Pi-7-Touchscreen-Display/dp/B0153R2A9I/ref=asc_df_B0153R2A9I/?tag=hyprod-20&linkCode=df0&hvadid=198093101467&hvpos=&hvnetw=g&hvrand=4311572734010948793&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9060223&hvtargid=pla-378617883326&psc=1&mcid=5ce70dae24e7321fb9c2fa80b99a732b&gclid=Cj0KCQiA35urBhDCARIsAOU7Qwmdh9hV4n8HLwwMMVZYcxkEfUKtCS7TC4i4cexnMaeTHyhxbOu2v_QaAoOyEALw_wcB) |
 | Microphone | Mini USB Microphone | [Adafruit](https://www.adafruit.com/product/3367?gad_source=1&gclid=Cj0KCQiA35urBhDCARIsAOU7QwkiuBVZTYd5D6t3PBqZuUp6ylpcfJ83huYcisZoye682M0gpVEqZ60aAhBREALw_wcB) |
 | Speaker | Audio Jack Speaker | [Walmart](https://www.walmart.com/ip/RONSHIN-Portable-Computer-Speakers-USB-Powered-Desktop-Mini-Speaker-Bass-Sound-Music-Player-System-Wired-Small-Speaker/456510005) |
-| LED Array | NeoPixel | [Adafruit](https://www.digikey.com/en/products/detail/adafruit-industries-llc/3919/9658068?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_Medium%20ROAS%20Categories&utm_term=&utm_content=&utm_id=go_cmp-20223376311_adg-_ad-__dev-c_ext-_prd-9658068_sig-Cj0KCQiA35urBhDCARIsAOU7QwnqkPnTZBR7gY6ih8k1XNlwe5AUOKFZHMWirH3XGicrwXYhpPA7BgkaAsxcEALw_wcB&gad_source=1&gclid=Cj0KCQiA35urBhDCARIsAOU7QwnqkPnTZBR7gY6ih8k1XNlwe5AUOKFZHMWirH3XGicrwXYhpPA7BgkaAsxcEALw_wcB) |
+| LED Array | RGD LEDS | [Adafruit](https://www.adafruit.com/product/159?gad_source=1&gclid=CjwKCAiAmsurBhBvEiwA6e-WPMgzUG9RXTCO4OjRLj_y_v4fpFzSqDyQS1htRjL9T2qelu1-n4vHNxoCQCAQAvD_BwE) |
 | Breakout | PWM Breakout | [Adafruit](https://www.adafruit.com/product/1411) |
 
 # Hardware Setup
