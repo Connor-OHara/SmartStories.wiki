@@ -60,4 +60,4 @@ Below is a step-by-step guide on how to operate the project properly.
 2) Wait for the Raspberry Pi to complete its communication with OpenAI
 3) Listen to the story and enjoy the show.
 
-Here is a video demonstration - [YouTube]()
+Here is a video demonstration - [YouTube](https://www.youtube.com/watch?v=ALAQZ4-a01M&ab_channel=RobertBayer)
