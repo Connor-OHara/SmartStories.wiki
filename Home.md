@@ -46,7 +46,8 @@ The case was laser-cut using a box layout from [MakerCase](https://en.makercase.
 
 # C++ Code
 The primary software for the project is C++, which calls the Python code and several Linux bash commands.
-Add Link Here
+
+C++ Controller - [Controller.cpp]()
 
 # Python Code
 The APIs for the project are communicated through the Python script.
@@ -56,7 +57,7 @@ Python Script - [SmartStories.py](https://github.com/Connor-OHara/SmartStories/b
 # Guide
 Below is a step-by-step guide on how to operate the project properly.
 1) Hold the button and speak clearly into the microphone. Once you finish describing your story, release the button.
-2) Wait for the Raspberry Pi to complete its communication to OpenAI
+2) Wait for the Raspberry Pi to complete its communication with OpenAI
 3) Listen to the story and enjoy the show.
 
 Here is a video demonstration - [YouTube]()
